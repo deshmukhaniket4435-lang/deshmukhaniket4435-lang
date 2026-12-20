@@ -4,7 +4,7 @@
 
 Final-year Computer Science student based in Sangli, Maharashtra, India, building **Power BI dashboards**, **full-stack web applications**, and **practical AI/ML solutions**. Open to Data Analytics and IT/software placement opportunities.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-aniketdeshmukh.vercel.app-7c3aed?style=flat-square&logo=vercel&logoColor=white)](https://aniketdeshmukh.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-aniket--portfolio--dev--six.vercel.app-b51220?style=flat-square&logo=vercel&logoColor=white)](https://aniket-portfolio-dev-six.vercel.app/)
 [![Linktree](https://img.shields.io/badge/Linktree-aniketdeshmukh0529-43e660?style=flat-square&logo=linktree&logoColor=111827)](https://linktr.ee/aniketdeshmukh0529)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aniketdeshmukh0529-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniketdeshmukh0529)
 [![Email](https://img.shields.io/badge/Email-deshmukhaniket4435%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:deshmukhaniket4435@gmail.com)
